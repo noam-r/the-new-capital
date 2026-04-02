@@ -1,0 +1,17 @@
+site_name: The New Capital
+site_description: A manifesto on language, labor, and power.
+
+theme:
+  name: null
+  custom_dir: custom_theme
+
+nav:
+  - Home: index.md
+  - Preface: 01-preface.md
+  - Manifesto: 02-the-new-capital.md
+  - Summary: 03-short-manifesto.md
+  - Theses: 04-theses.md
+  - Workers: 05-workers-and-labor.md
+  - Creatives: 06-creatives-educators.md
+  - Policy: 07-policy-and-governance.md
+  - Statement: 08-public-statement.md
